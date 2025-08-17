@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Club - Week 1: Kickoff & "Hello AI!"</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: "Cool Blues and Warm Grays" -->
+    <!-- Application Structure Plan: This standalone single-page application focuses exclusively on Week 1 content. It is structured with an introductory overview, followed by a new section detailing the distinction between AI and ML and another for real-world applications. It then moves to sections for "What You'll Do," "Mini-Project Spotlight" (now including step-by-step instructions for running the code), "Useful Resources & Links," and "Your Custom Links." This linear, dedicated structure ensures all information for Week 1 is immediately accessible and clear. -->
+    <!-- Visualization & Content Choices: Content is text-based within styled cards. Unicode icons (✨ for overview, 💻 for do, 🚀 for project, 🔗 for official links, 📝 for custom links) visually enhance sections. The "Your Custom Links" section features a simple JavaScript implementation for adding dynamic user-provided links, demonstrating basic interactivity. No charts or complex visualizations are used as they are not relevant to the Week 1 content. The step-by-step instructions for running code use ordered lists and code blocks for clarity. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-blue-700 shadow-md">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-3xl font-bold text-white text-center">AI Club: Week 1 Kickoff!</h1>
+            <p class="text-blue-100 text-center text-lg mt-1">Hello AI! Your Journey Begins Here</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <section class="mb-12">
+            <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                <span class="text-5xl mb-4 block">✨</span>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Welcome to Your AI Adventure!</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    This first week is all about sparking your curiosity and getting a hands-on feel for Artificial Intelligence. We'll demystify what AI and Machine Learning really are and set the stage for all the exciting things we'll explore together in the AI Club. Get ready for an engaging start!
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <div class="bg-white p-8 rounded-lg shadow-lg">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">AI vs. Machine Learning: What's the Difference?</h2>
+                <div class="flex flex-col md:flex-row gap-8 items-center md:items-start max-w-4xl mx-auto">
+                    <div class="md:w-1/2 p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-3 flex items-center"><span class="text-blue-500 mr-2">🧠</span>Artificial Intelligence (AI)</h3>
+                        <p class="text-gray-700 mb-4">
+                            Think of **Artificial Intelligence (AI)** as the **big umbrella**. It's a broad field of computer science focused on creating machines that can **think, reason, learn, and act like humans**. The goal of AI is to make machines intelligent enough to solve problems and perform tasks that typically require human intellect. This includes things like planning, understanding language, recognizing objects, and making decisions.
+                        </p>
+                        <p class="text-gray-600 italic">
+                            Example: A chess-playing computer that can beat a grandmaster – it's demonstrating intelligence.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-3 flex items-center"><span class="text-blue-500 mr-2">📊</span>Machine Learning (ML)</h3>
+                        <p class="text-gray-700 mb-4">
+                            **Machine Learning (ML)** is a **subset of AI**. It's a specific approach within AI that enables systems to **learn from data without being explicitly programmed**. Instead of writing rules for every possible scenario, you feed an ML model a lot of data, and it learns patterns and relationships, then uses those to make predictions or decisions.
+                        </p>
+                        <p class="text-gray-600 italic">
+                            Example: An email spam filter that learns what spam looks like by analyzing thousands of emails and then identifies new spam messages.
+                        </p>
+                    </div>
+                </div>
+                <div class="text-center text-lg text-gray-700 mt-8 max-w-2xl mx-auto">
+                    <p class="font-bold">In short:</p>
+                    <p class="mt-2">
+                        **AI is the larger concept of creating intelligent machines, while ML is a method or technique that enables AI to learn from data.** All machine learning is AI, but not all AI is machine learning.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <div class="bg-white p-8 rounded-lg shadow-lg">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">AI & ML in the Real World: Everyday Examples</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
+                    <div class="p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2 flex items-center"><span class="text-green-500 mr-2">📱</span>Smartphones & Digital Assistants</h3>
+                        <p class="text-gray-700">
+                            **Facial Recognition** (unlocking your phone), **Voice Assistants** (Siri, Alexa, Google Assistant), **Autocorrect & Predictive Text**, and **Spam Filters** in your email.
+                        </p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2 flex items-center"><span class="text-purple-500 mr-2">🛒</span>Online Shopping & Entertainment</h3>
+                        <p class="text-gray-700">
+                            **Product Recommendations** (Amazon, Netflix, Spotify), **Targeted Advertising**, and **Content Curation** on social media feeds.
+                        </p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2 flex items-center"><span class="text-red-500 mr-2">🚗</span>Transportation & Navigation</h3>
+                        <p class="text-gray-700">
+                            **Real-time Traffic Predictions** (Google Maps, Waze), **Ride-sharing App Pricing** (Uber, Lyft), and the underlying technology for **Self-Driving Cars**.
+                        </p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-md border border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2 flex items-center"><span class="text-yellow-500 mr-2">🏦</span>Finance & Security</h3>
+                        <p class="text-gray-700">
+                            **Fraud Detection** in banking and credit card transactions, **Algorithmic Trading**, and automated **Customer Service Chatbots**.
+                        </p>
+                    </div>
+                </div>
+                <p class="text-center text-lg text-gray-700 mt-8 max-w-2xl mx-auto">
+                    As you can see, AI and ML are not just futuristic concepts, but powerful technologies already integrated into almost every aspect of our daily lives, making things smarter, faster, and more personalized!
+                </p>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-8 mb-12">
+            <!-- Removed "What You'll Learn" section -->
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition flex flex-col items-center text-center">
+                <span class="text-4xl mb-3 block">💻</span>
+                <h3 class="text-2xl font-semibold text-gray-900 mb-2">What You'll Do</h3>
+                <ul class="list-none text-gray-700 text-left w-full space-y-2 px-4">
+                    <li class="flex items-center"><span class="mr-2 text-blue-500">✔</span> Participate in an **Interactive Demo & Discussion** on AI vs. ML.</li>
+                    <li class="flex items-center"><span class="mr-2 text-blue-500">✔</span> Get **hands-on** with **Google's Teachable Machine** to train simple models.</li>
+                    <li class="flex items-center"><span class="mr-2 text-blue-500">✔</span> Run your **"Hello World" AI script** using Python and `scikit-learn`.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="bg-white p-8 rounded-lg shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Mini-Project Spotlight: "Hello World" of AI</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+                <div class="md:w-1/2">
+                    <p class="text-lg text-gray-700 mb-4">
+                        This mini-project is designed to give you your very first direct experience with a Machine Learning model. Don't worry about understanding every line of code just yet; the goal is to see the magic happen!
+                    </p>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">What It Involves:</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>**Running a Simple Python Script:** You'll execute a basic `print` statement.</li>
+                        <li>**Seeing Instant Results:** This quick win shows you how code translates to action.</li>
+                    </ul>
+                    <p class="text-md text-gray-600 mt-4">
+                        This quick success will show you how straightforward the initial steps into AI can be and lay the groundwork for deeper understanding.
+                    </p>
+                    <div class="mt-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3 flex items-center"><span class="text-indigo-500 mr-2">```</span>Hello World AI Code</h4>
+                        <div class="bg-gray-800 text-white p-4 rounded-md relative">
+                            <button id="copyCodeButton" class="absolute top-2 right-2 bg-gray-700 hover:bg-gray-600 text-white text-xs font-bold py-1 px-2 rounded">Copy</button>
+                            <pre><code id="helloWorldCode" class="language-python">
+print("Hello, AI Club!")
+                            </code></pre>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4">How to Run Your First Code:</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <h5 class="font-bold text-lg text-blue-700 mb-2">Option 1: Using Google Colab (Recommended for Beginners) 💻</h5>
+                                <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                                    <li>**Open Google Colab:** Go to <a href="[https://colab.research.google.com/](https://colab.research.google.com/)" target="_blank" class="text-blue-600 hover:underline">colab.research.google.com</a> in your web browser. You might need to sign in with your Google account.</li>
+                                    <li>**Create a New Notebook:** Click on **"File"** > **"New notebook"**.</li>
+                                    <li>**Paste the Code:** Click inside the gray **"code cell"** and paste the `print("Hello, AI Club!")` code.</li>
+                                    <li>**Run the Code:** Click the **small "Play" button** (▶) on the left of the code cell, or press `Shift + Enter`.</li>
+                                    <li>**See the Output:** The text `Hello, AI Club!` will appear below the cell!</li>
+                                </ol>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-blue-700 mb-2">Option 2: Using a Local Python Environment 🐍</h5>
+                                <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                                    <li>**Install Python:** If you haven't, download and install Python from <a href="[https://www.python.org/downloads/](https://www.python.org/downloads/)" target="_blank" class="text-blue-600 hover:underline">python.org/downloads/</a>. **Remember to check "Add Python to PATH" during installation (Windows).**</li>
+                                    <li>**Open a Text Editor:** Use Notepad (Windows), TextEdit (macOS - save as plain text), or VS Code.</li>
+                                    <li>**Create & Save File:** Create a new file, paste the code, and save it as `hello_ai.py` (e.g., on your Desktop).</li>
+                                    <li>**Open Terminal/Command Prompt:** Search for "Terminal" (macOS/Linux) or "Command Prompt"/"PowerShell" (Windows).</li>
+                                    <li>**Navigate to File:** Use `cd` to go to the folder where you saved your file (e.g., `cd Desktop`).</li>
+                                    <li>**Run the Code:** Type `python hello_ai.py` and press `Enter`.</li>
+                                    <li>**See the Output:** `Hello, AI Club!` will be displayed in your terminal.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center items-center p-4 bg-gray-100 rounded-lg border border-gray-200">
+                    <div class="text-center text-gray-500">
+                        <span class="text-6xl mb-2 block">🎉</span>
+                        <p class="text-xl font-medium">Your First Program!</p>
+                        <p class="text-sm">A small step, a giant leap into AI!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-8 rounded-lg shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Useful Resources & Links</h2>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="flex items-center bg-gray-50 p-4 rounded-md border border-gray-200">
+                    <span class="text-3xl mr-4">🔗</span>
+                    <div>
+                        <a href="[https://teachablemachine.withgoogle.com/](https://teachablemachine.withgoogle.com/)" target="_blank" class="text-blue-600 hover:underline font-semibold text-lg">Google Teachable Machine</a>
+                        <p class="text-gray-600 text-sm">Easily train AI models without code – perfect for our hands-on demos!</p>
+                    </div>
+                </div>
+                <div class="flex items-center bg-gray-50 p-4 rounded-md border border-gray-200">
+                    <span class="text-3xl mr-4">📚</span>
+                    <div>
+                        <a href="[https://scikit-learn.org/stable/index.html](https://scikit-learn.org/stable/index.html)" target="_blank" class="text-blue-600 hover:underline font-semibold text-lg">scikit-learn Documentation</a>
+                        <p class="text-gray-600 text-sm">The go-to Python library for machine learning. Explore examples and guides.</p>
+                    </div>
+                </div>
+                <div class="flex items-center bg-gray-50 p-4 rounded-md border border-gray-200">
+                    <span class="text-3xl mr-4">🐍</span>
+                    <div>
+                        <a href="[https://www.python.org/downloads/](https://www.python.org/downloads/)" target="_blank" class="text-blue-600 hover:underline font-semibold text-lg">Download Python</a>
+                        <p class="text-gray-600 text-sm">Get Python installed on your system to run our scripts and more.</p>
+                    </div>
+                </div>
+                <div class="flex items-center bg-gray-50 p-4 rounded-md border border-gray-200">
+                    <span class="text-3xl mr-4">🎓</span>
+                    <div>
+                        <a href="[https://colab.research.google.com/](https://colab.research.google.com/)" target="_blank" class="text-blue-600 hover:underline font-semibold text-lg">Google Colab</a>
+                        <p class="text-gray-600 text-sm">Cloud-based Jupyter notebooks for collaborative coding without setup.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Your Custom Links</h2>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-gray-50 p-6 rounded-md border border-gray-200">
+                    <p class="text-gray-700 mb-4">Have a great resource you found? Add it here for quick access!</p>
+                    <div class="flex flex-col md:flex-row gap-4 mb-4">
+                        <input type="text" id="linkNameInput" placeholder="Link Name (e.g., Cool AI Blog)" class="flex-grow p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <input type="url" id="linkUrlInput" placeholder="[https://example.com/resource](https://example.com/resource)" class="flex-grow p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <button id="addLinkButton" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-md transition duration-300 whitespace-nowrap">Add Link</button>
+                    </div>
+                </div>
+                <div id="customLinksDisplay" class="space-y-4">
+                    <p class="text-center text-gray-500" id="noCustomLinksMessage">No custom links added yet.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <p>&copy; 2025 AI Club. All rights reserved.</p>
+            <p class="mt-2 text-sm">Empowering the next generation of AI innovators.</p>
+        </div>
+    </footer>
+
+    <script>
+        const linkNameInput = document.getElementById('linkNameInput');
+        const linkUrlInput = document.getElementById('linkUrlInput');
+        const addLinkButton = document.getElementById('addLinkButton');
+        const customLinksDisplay = document.getElementById('customLinksDisplay');
+        const noCustomLinksMessage = document.getElementById('noCustomLinksMessage');
+
+        addLinkButton.addEventListener('click', () => {
+            const linkName = linkNameInput.value.trim();
+            const linkUrl = linkUrlInput.value.trim();
+
+            if (linkName && linkUrl) {
+                try {
+                    new URL(linkUrl);
+                    const newLinkDiv = document.createElement('div');
+                    newLinkDiv.className = 'flex items-center bg-gray-50 p-4 rounded-md border border-gray-200';
+                    newLinkDiv.innerHTML = `
+                        <span class="text-3xl mr-4">📝</span>
+                        <div>
+                            <a href="${linkUrl}" target="_blank" class="text-blue-600 hover:underline font-semibold text-lg">${linkName}</a>
+                            <p class="text-gray-600 text-sm">${linkUrl}</p>
+                        </div>
+                    `;
+                    customLinksDisplay.appendChild(newLinkDiv);
+
+                    if (noCustomLinksMessage) {
+                        noCustomLinksMessage.remove();
+                    }
+
+                    linkNameInput.value = '';
+                    linkUrlInput.value = '';
+                } catch (e) {
+                    alert('Please enter a valid URL (e.g., [https://example.com](https://example.com))');
+                }
+            } else {
+                alert('Please enter both a link name and a URL.');
+            }
+        });
+
+        // Copy to clipboard functionality
+        document.getElementById('copyCodeButton').addEventListener('click', function() {
+            const codeElement = document.getElementById('helloWorldCode');
+            const codeText = codeElement.innerText;
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = codeText;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                alert('Code copied to clipboard!');
+            } catch (err) {
+                console.error('Failed to copy text: ', err);
+                alert('Failed to copy code. Please copy manually.');
+            }
+        });
+    </script>
+</body>
+</html>
